@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS accounts (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  username VARCHAR(24) NOT NULL UNIQUE,
+  full_name VARCHAR(60) NOT NULL,
+  password_hash VARCHAR(180) NOT NULL,
+  balance BIGINT NOT NULL CHECK (balance >= 0)
+);
+CREATE TABLE IF NOT EXISTS entries (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  account_id BIGINT NOT NULL,
+  reference_id VARCHAR(40) NOT NULL,
+  party VARCHAR(60) NOT NULL,
+  memo VARCHAR(90) NOT NULL,
+  amount BIGINT NOT NULL,
+  running_balance BIGINT NOT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE(account_id, reference_id),
+  FOREIGN KEY (account_id) REFERENCES accounts(id)
+);

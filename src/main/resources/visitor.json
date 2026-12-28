@@ -1,0 +1,51 @@
+{
+  "signedIn": true,
+  "role": "Visitor",
+  "account": {
+    "username": "arjun",
+    "name": "Arjun Rao",
+    "balance": 5260000
+  },
+  "entries": [
+    {
+      "party": "Isha Nair",
+      "memo": "Trip refund",
+      "amount": 150000,
+      "running_balance": 5260000,
+      "created_at": "DAY0",
+      "reference_id": "3653743b-ff7b-4291-8ff1-6e10cfacca36"
+    },
+    {
+      "party": "Maya Sen",
+      "memo": "Dinner split",
+      "amount": -85000,
+      "running_balance": 5110000,
+      "created_at": "DAY-1",
+      "reference_id": "dddcdd6d-178b-4666-8bf2-02479915b6a8"
+    },
+    {
+      "party": "Kabir Shah",
+      "memo": "Project payment",
+      "amount": 320000,
+      "running_balance": 5195000,
+      "created_at": "DAY-3",
+      "reference_id": "08836dcb-64bc-41e3-ae90-26f0821647d0"
+    },
+    {
+      "party": "Isha Nair",
+      "memo": "Weekend stay",
+      "amount": -125000,
+      "running_balance": 4875000,
+      "created_at": "DAY-4",
+      "reference_id": "0b86d083-802b-4380-a236-bca75d1fd957"
+    },
+    {
+      "party": "FundFlow",
+      "memo": "Demo opening credit",
+      "amount": 5000000,
+      "running_balance": 5000000,
+      "created_at": "DAY-6",
+      "reference_id": "b4035e8a-f4fa-4fa1-acab-ffde66b4a488"
+    }
+  ]
+}
